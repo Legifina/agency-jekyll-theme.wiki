@@ -2,7 +2,7 @@
 
 ### **Préambule**
 
-Les présentes conditions générales de vente (ci-après les "CGV") définissent les conditions contractuelles entre **AMMI MarkeTIC** (ci-après le "Vendeur") et toute personne physique ou morale souhaitant commander ses services (ci-après le "Client").
+Les présentes conditions générales de vente (ci-après les "CGV") définissent les conditions contractuelles entre **Légifina** (ci-après le "Vendeur") et toute personne physique ou morale souhaitant commander ses services (ci-après le "Client").
 
 ### **Article 1 - Objet**
 
