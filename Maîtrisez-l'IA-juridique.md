@@ -1,4 +1,4 @@
-## Unité d'étude: Maîtrisez l'IA juridique
+## Maîtrisez l'IA juridique
 
 Cette unité d'étude s'adresse aux professionnels du droit et aux étudiants en droit à partir de la deuxième année de licence. Elle se déroule sur 5 jours et vise à explorer les fonctionnalités avancées de la plateforme Ordalie pour optimiser vos recherches juridiques et votre rédaction de documents.
 
