@@ -1,4 +1,4 @@
-## Unité d'étude : Création d'articles automatisée
+## Création d'articles automatisée
 
 Cette unité d'étude se déroule sur 5 jours et vise à familiariser les participants avec la création d'articles assistée par intelligence artificielle.
 
